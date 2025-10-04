@@ -1,0 +1,16 @@
+Biner, output kompilasi, dan cache
+[Bb]in/
+[Oo]bj/
+
+Visual Studio Code cache
+.vscode/
+
+Package files
+*.nupkg
+*.suo
+*.user
+*.pdb
+*.tmp
+
+.NET generated files
+*.lock.json
